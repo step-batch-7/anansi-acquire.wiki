@@ -12,4 +12,4 @@
 ![homepage](images/exchange_sell_keepStocks.jpg)
 ![homepage](images/activityAfterMerging.jpg)
 ![homepage](images/gameOver_scorePage.jpg)
-![homepage](quitGame.jpg)
+![homepage](images/quitGame.jpg)
