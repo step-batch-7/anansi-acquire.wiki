@@ -1,5 +1,5 @@
 # Mockups
-
+## Homepage
 ![homepage](images/homePage.jpg)
 ![homepage](images/hostPage.jpg)
 ![homepage](images/joinPage.jpg)
