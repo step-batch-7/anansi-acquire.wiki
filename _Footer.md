@@ -1,3 +1,3 @@
 ```
-##ACQUIRE##
--by Anansi 
+**ACQUIRE**
+-by Anansi
