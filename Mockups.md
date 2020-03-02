@@ -1,6 +1,6 @@
 # Mockups
 
-![homepage](images/homepage.jpg)
+![homepage](images/homePage.jpg)
 ![homepage](images/hostPage.jpg)
 ![homepage](images/joinPage.jpg)
 ![homepage](images/gameStarting_waiting.jpg)
