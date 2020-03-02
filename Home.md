@@ -1,1 +1,1 @@
-![blob/master//images/anansiLogo.png]
+![img](images/anansiLogo.png)
