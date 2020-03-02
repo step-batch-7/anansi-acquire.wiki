@@ -1,4 +1,4 @@
-### Corporation
+## Corporation
 Two or more connected tiles (not diagonally) identified by a corporation building.
 
 ### Unincorporated Tile
