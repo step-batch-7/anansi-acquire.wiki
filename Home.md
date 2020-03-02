@@ -1,1 +1,1 @@
-[/images/anansiLogo.png]
+[[blob/master//images/anansiLogo.png]]
