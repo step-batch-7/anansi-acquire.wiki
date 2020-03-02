@@ -12,7 +12,7 @@
 ### Player waits here until all the players join the game
 ![homepage](images/gameStarting_waiting.jpg)
 
-### Player clicks on the inforcard tab
+### Player clicks on the infocard tab
 ![homepage](images/infoCard.jpg)
 
 ### Player clicks on a tile to place 
