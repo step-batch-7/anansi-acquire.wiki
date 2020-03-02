@@ -1,6 +1,7 @@
 # Mockups
 ### Homepage
 ![homepage](images/homePage.jpg)
+### User Clicks on "Host" in Homepage
 ![homepage](images/hostPage.jpg)
 ![homepage](images/joinPage.jpg)
 ![homepage](images/gameStarting_waiting.jpg)
