@@ -1,1 +1,1 @@
-[[images/anansiLogo.png]]
+[[/images/anansiLogo.png]]
