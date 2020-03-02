@@ -1,4 +1,3 @@
-# Mockups
 
 ### Homepage
 ![homepage](images/homePage.jpg)
