@@ -5,6 +5,7 @@
 ![homepage](images/hostPage.jpg)
 ### User clicks on "Join" in Homepage
 ![homepage](images/joinPage.jpg)
+### User waits here until all the players join the game
 ![homepage](images/gameStarting_waiting.jpg)
 ![homepage](images/infoCard.jpg)
 ![homepage](images/playersClickOnATileToPlace.jpg)
