@@ -1,19 +1,19 @@
 ## Corporation
 Two or more connected tiles (not diagonally) identified by a corporation building.
 
-### Unincorporated Tile
+## Unincorporated Tile
 One or more tiles that have not yet been incorporated.
 
-### Active Corporation
+## Active Corporation
 A corporation that is on the gameboard.
 
-### Safe Corporation
+## Safe Corporation
 A corporation that has 11 or more tiles on the gameboard.
 
-### Corporation Founder
+## Corporation Founder
 The player who creates a corporation by joining two or more tiles.
 
-### Founder's Bonus Stock
+## Founder's Bonus Stock
 The founder of a corporation is given one free stock card of that corporation.
 
 ### Majority And Minority Stockholders
