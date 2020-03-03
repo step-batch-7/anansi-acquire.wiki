@@ -1,2 +1,2 @@
-## acquire
-### 1. [HOME](Home)
+### ACQUIRE
+#### 1. [HOME](Home)
