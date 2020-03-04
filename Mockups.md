@@ -24,7 +24,7 @@
 
 ### Player buying stocks of built corporation
 
-![homepage](images/player_buying_the_stocks.png)
+![homepage](images/player_buying_the_stocks_of_corporation.png)
 
 ### Player merging two equal corporations
 
