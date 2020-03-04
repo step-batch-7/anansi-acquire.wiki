@@ -18,7 +18,11 @@
 
 ![homepage](images/its_player_turn.png)
 
-### Player selecting a corporation to establish
+### Player establishing a corperation
+##### selecting corperation
+![homepage](images/player_selecting_corporation_to_establish.png)
+
+##### establishing
 
 ![homepage](images/player_establishing_corporation.png)
 
@@ -26,17 +30,41 @@
 
 ![homepage](images/player_buying_the_stocks_of_corporation.png)
 
-### Player merging two equal corporations
+### Player waits for his turn
 
-![homepage](images/merge_between_two_equal_corporation.png)
+![homepage](images/player_waiting_for_his_turn.png)
+
+### Player merging two corporations
+
+![homepage](images/player_merging_corporations.png)
+
+### Player got majority bonus
+
+![bonus](images/player_got_bonus)
 
 ### Player selling or exchanging stocks of merged corporation
 
 ![homepage](images/player_selling_or_exchanging_stocks.png)
 
-### Activity log after merging
+### after merging two corporations
+
+![homepage](images/after_merging.png)
+
+### Player merging two equal corporations
+
+![homepage](images/merge_between_two_equal_corporation.png)
+
+### after merging two equal corporations
 
 ![homepage](images/after_merge_between_two_equal_corporation.png)
+
+### unplayable tile
+
+![homepage](images/unplayable_tiles.png)
+
+### replace unplayable tile
+
+![homepage](images/replace_unplayable_tiles.png)
 
 ### Gameover screen
 
