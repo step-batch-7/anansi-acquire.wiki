@@ -40,7 +40,7 @@
 
 ### Player got majority bonus
 
-![bonus](images/player_got_bonus)
+![bonus](images/player_got_bonus.png)
 
 ### Player selling or exchanging stocks of merged corporation
 
