@@ -8,7 +8,7 @@
 
 ### Player clicks on "Join" in Homepage
 
-![homepage](images/join.png)
+![homepage](images/Join.png)
 
 ### Player waits here until all the players join the game
 
