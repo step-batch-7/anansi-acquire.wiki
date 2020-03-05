@@ -46,7 +46,7 @@
 
 ![homepage](images/player_selling_or_exchanging_stocks.png)
 
-### after merging two corporations
+### After merging two corporations
 
 ![homepage](images/after_merging.png)
 
@@ -54,15 +54,15 @@
 
 ![homepage](images/merge_between_two_equal_corporation.png)
 
-### after merging two equal corporations
+### After merging two equal corporations
 
 ![homepage](images/after_merge_between_two_equal_corporation.png)
 
-### unplayable tile
+### Unplayable tile
 
 ![homepage](images/unplayable_tiles.png)
 
-### replace unplayable tile
+### Replace unplayable tile
 
 ![homepage](images/replace_unplayable_tiles.png)
 
