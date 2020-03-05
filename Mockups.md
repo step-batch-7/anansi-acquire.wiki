@@ -75,3 +75,7 @@
 ### Popup for quit
 
 ![homepage](images/quit_confirmation.png)
+
+### popup for other players after a player quit the game, players count is less than 3
+
+![messageCantContinue](images/game_over_because_of_player_quit.png)
