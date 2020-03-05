@@ -8,7 +8,7 @@
 
 ### Player clicks on "Join" in Homepage
 
-![homepage](images/Join.png)
+![homepage](images/join.png)
 
 ### Player waits here until all the players join the game
 
@@ -19,7 +19,9 @@
 ![homepage](images/its_player_turn.png)
 
 ### Player establishing a corperation
+
 ##### selecting corperation
+
 ![homepage](images/player_selecting_corporation_to_establish.png)
 
 ##### establishing
